@@ -1,0 +1,901 @@
+
+weapon_coin.webp
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/explode/coin_fx_explode/coin_fx_explode_0
+  rotate: true
+  xy: 1622, 786
+  size: 122, 127
+  orig: 314, 314
+  offset: 95, 97
+  index: -1
+image/explode/coin_fx_explode/coin_fx_explode_1
+  rotate: true
+  xy: 1622, 786
+  size: 122, 127
+  orig: 314, 314
+  offset: 95, 97
+  index: -1
+image/explode/coin_fx_explode/coin_fx_explode_2
+  rotate: true
+  xy: 1622, 786
+  size: 122, 127
+  orig: 314, 314
+  offset: 95, 97
+  index: -1
+image/explode/coin_fx_explode/coin_fx_explode_12
+  rotate: false
+  xy: 1845, 956
+  size: 189, 186
+  orig: 314, 314
+  offset: 54, 53
+  index: -1
+image/explode/coin_fx_explode/coin_fx_explode_13
+  rotate: true
+  xy: 1841, 709
+  size: 199, 194
+  orig: 314, 314
+  offset: 49, 47
+  index: -1
+image/explode/coin_fx_explode/coin_fx_explode_14
+  rotate: true
+  xy: 1833, 119
+  size: 209, 203
+  orig: 314, 314
+  offset: 44, 41
+  index: -1
+image/explode/coin_fx_explode/coin_fx_explode_15
+  rotate: false
+  xy: 4, 316
+  size: 219, 213
+  orig: 314, 314
+  offset: 38, 35
+  index: -1
+image/explode/coin_fx_explode/coin_fx_explode_16
+  rotate: false
+  xy: 707, 553
+  size: 230, 222
+  orig: 314, 314
+  offset: 32, 32
+  index: -1
+image/explode/coin_fx_explode/coin_fx_explode_17
+  rotate: false
+  xy: 256, 1011
+  size: 239, 222
+  orig: 314, 314
+  offset: 27, 38
+  index: -1
+image/explode/coin_fx_explode/coin_fx_explode_18
+  rotate: false
+  xy: 4, 1001
+  size: 248, 232
+  orig: 314, 314
+  offset: 22, 33
+  index: -1
+image/explode/coin_fx_explode/coin_fx_explode_19
+  rotate: false
+  xy: 4, 1237
+  size: 258, 243
+  orig: 314, 314
+  offset: 17, 28
+  index: -1
+image/explode/coin_fx_explode/coin_fx_explode_3
+  rotate: true
+  xy: 1433, 1013
+  size: 122, 129
+  orig: 314, 314
+  offset: 95, 95
+  index: -1
+image/explode/fx_explope/fx_explope_0
+  rotate: false
+  xy: 520, 1575
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+image/explode/fx_explope/fx_explope_1
+  rotate: false
+  xy: 520, 1575
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+image/explode/fx_explope/fx_explope_2
+  rotate: false
+  xy: 520, 1575
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+image/explode/fx_explope/fx_explope_20
+  rotate: false
+  xy: 520, 1575
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+image/explode/fx_explope/fx_explope_3
+  rotate: false
+  xy: 520, 1575
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+image/explode/fx_explope/fx_explope_14
+  rotate: true
+  xy: 1844, 487
+  size: 218, 153
+  orig: 314, 314
+  offset: 49, 91
+  index: -1
+image/explode/fx_explope/fx_explope_15
+  rotate: true
+  xy: 1881, 1149
+  size: 219, 155
+  orig: 314, 314
+  offset: 49, 90
+  index: -1
+image/explode/fx_explope/fx_explope_16
+  rotate: true
+  xy: 1875, 1372
+  size: 222, 156
+  orig: 314, 314
+  offset: 47, 89
+  index: -1
+image/explode/fx_explope/fx_explope_17
+  rotate: true
+  xy: 1879, 1822
+  size: 220, 156
+  orig: 314, 314
+  offset: 49, 89
+  index: -1
+image/explode/fx_explope/fx_explope_18
+  rotate: true
+  xy: 1879, 1601
+  size: 217, 158
+  orig: 314, 314
+  offset: 51, 88
+  index: -1
+image/explode/fx_explope/fx_explope_4
+  rotate: false
+  xy: 1208, 1011
+  size: 156, 122
+  orig: 314, 314
+  offset: 73, 101
+  index: -1
+image/explode/fx_explope/fx_explope_9
+  rotate: false
+  xy: 1844, 340
+  size: 200, 143
+  orig: 314, 314
+  offset: 57, 96
+  index: -1
+image/weapon/weapon_coin_add_0
+  rotate: false
+  xy: 4, 1484
+  size: 512, 558
+  orig: 512, 768
+  offset: 0, 119
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_0
+  rotate: false
+  xy: 702, 316
+  size: 225, 227
+  orig: 256, 384
+  offset: 15, 81
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_1
+  rotate: false
+  xy: 520, 1813
+  size: 226, 229
+  orig: 256, 384
+  offset: 15, 80
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_10
+  rotate: true
+  xy: 977, 1818
+  size: 224, 222
+  orig: 256, 384
+  offset: 17, 84
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_11
+  rotate: true
+  xy: 981, 1363
+  size: 223, 222
+  orig: 256, 384
+  offset: 18, 84
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_12
+  rotate: true
+  xy: 1204, 1593
+  size: 221, 222
+  orig: 256, 384
+  offset: 19, 84
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_13
+  rotate: false
+  xy: 1427, 1821
+  size: 221, 221
+  orig: 256, 384
+  offset: 19, 85
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_14
+  rotate: false
+  xy: 1655, 1598
+  size: 220, 220
+  orig: 256, 384
+  offset: 19, 85
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_15
+  rotate: false
+  xy: 1658, 1146
+  size: 219, 221
+  orig: 256, 384
+  offset: 19, 84
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_2
+  rotate: false
+  xy: 470, 78
+  size: 227, 230
+  orig: 256, 384
+  offset: 15, 79
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_20
+  rotate: true
+  xy: 1207, 1363
+  size: 226, 218
+  orig: 256, 384
+  offset: 17, 86
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_21
+  rotate: true
+  xy: 1400, 782
+  size: 225, 218
+  orig: 256, 384
+  offset: 17, 86
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_22
+  rotate: true
+  xy: 1429, 1364
+  size: 225, 218
+  orig: 256, 384
+  offset: 17, 86
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_23
+  rotate: true
+  xy: 1170, 553
+  size: 225, 220
+  orig: 256, 384
+  offset: 17, 85
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_26
+  rotate: false
+  xy: 1208, 1137
+  size: 221, 222
+  orig: 256, 384
+  offset: 16, 83
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_27
+  rotate: false
+  xy: 1384, 102
+  size: 221, 222
+  orig: 256, 384
+  offset: 16, 83
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_28
+  rotate: true
+  xy: 1176, 782
+  size: 224, 220
+  orig: 256, 384
+  offset: 15, 85
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_29
+  rotate: true
+  xy: 750, 1586
+  size: 225, 224
+  orig: 256, 384
+  offset: 15, 81
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_3
+  rotate: false
+  xy: 525, 1347
+  size: 225, 229
+  orig: 256, 384
+  offset: 16, 81
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_4
+  rotate: false
+  xy: 520, 1580
+  size: 226, 229
+  orig: 256, 384
+  offset: 16, 81
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_5
+  rotate: false
+  xy: 754, 1357
+  size: 223, 225
+  orig: 256, 384
+  offset: 17, 81
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_6
+  rotate: true
+  xy: 941, 553
+  size: 222, 225
+  orig: 256, 384
+  offset: 17, 82
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_7
+  rotate: false
+  xy: 755, 1129
+  size: 223, 224
+  orig: 256, 384
+  offset: 16, 82
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_8
+  rotate: false
+  xy: 982, 1136
+  size: 222, 223
+  orig: 256, 384
+  offset: 17, 82
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_9
+  rotate: true
+  xy: 931, 88
+  size: 224, 223
+  orig: 256, 384
+  offset: 18, 82
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_0
+  rotate: false
+  xy: 1368, 1065
+  size: 56, 68
+  orig: 256, 384
+  offset: 131, 192
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_1
+  rotate: false
+  xy: 931, 7
+  size: 66, 77
+  orig: 256, 384
+  offset: 122, 183
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_10
+  rotate: true
+  xy: 949, 786
+  size: 112, 124
+  orig: 256, 384
+  offset: 73, 136
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_11
+  rotate: true
+  xy: 755, 1013
+  size: 112, 125
+  orig: 256, 384
+  offset: 70, 134
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_12
+  rotate: true
+  xy: 1833, 4
+  size: 111, 124
+  orig: 256, 384
+  offset: 68, 133
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_16
+  rotate: true
+  xy: 639, 1248
+  size: 95, 111
+  orig: 256, 384
+  offset: 67, 132
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_17
+  rotate: true
+  xy: 1158, 5
+  size: 89, 106
+  orig: 256, 384
+  offset: 67, 132
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_18
+  rotate: false
+  xy: 1753, 808
+  size: 83, 100
+  orig: 256, 384
+  offset: 67, 132
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_19
+  rotate: false
+  xy: 1469, 4
+  size: 76, 94
+  orig: 256, 384
+  offset: 67, 132
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_2
+  rotate: false
+  xy: 1549, 13
+  size: 73, 85
+  orig: 256, 384
+  offset: 115, 175
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_20
+  rotate: false
+  xy: 1626, 12
+  size: 68, 86
+  orig: 256, 384
+  offset: 67, 133
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_21
+  rotate: false
+  xy: 884, 1047
+  size: 60, 78
+  orig: 256, 384
+  offset: 67, 133
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_22
+  rotate: false
+  xy: 1566, 1067
+  size: 51, 68
+  orig: 256, 384
+  offset: 67, 134
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_23
+  rotate: false
+  xy: 4, 23
+  size: 40, 54
+  orig: 256, 384
+  offset: 68, 137
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_3
+  rotate: false
+  xy: 1384, 5
+  size: 81, 93
+  orig: 256, 384
+  offset: 107, 167
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_4
+  rotate: true
+  xy: 1268, 7
+  size: 87, 99
+  orig: 256, 384
+  offset: 101, 161
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_5
+  rotate: false
+  xy: 1077, 793
+  size: 93, 105
+  orig: 256, 384
+  offset: 95, 155
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_6
+  rotate: true
+  xy: 525, 1245
+  size: 98, 110
+  orig: 256, 384
+  offset: 90, 150
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_0
+  rotate: true
+  xy: 1158, 98
+  size: 223, 222
+  orig: 256, 384
+  offset: 16, 84
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_1
+  rotate: false
+  xy: 750, 1815
+  size: 223, 227
+  orig: 256, 384
+  offset: 16, 81
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_10
+  rotate: false
+  xy: 1158, 328
+  size: 224, 221
+  orig: 256, 384
+  offset: 17, 85
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_11
+  rotate: false
+  xy: 1430, 1596
+  size: 221, 221
+  orig: 256, 384
+  offset: 19, 85
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_12
+  rotate: true
+  xy: 1651, 1371
+  size: 221, 220
+  orig: 256, 384
+  offset: 18, 85
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_13
+  rotate: false
+  xy: 1433, 1139
+  size: 221, 221
+  orig: 256, 384
+  offset: 18, 85
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_14
+  rotate: false
+  xy: 1609, 102
+  size: 220, 222
+  orig: 256, 384
+  offset: 18, 84
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_15
+  rotate: false
+  xy: 1394, 555
+  size: 220, 223
+  orig: 256, 384
+  offset: 18, 83
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_16
+  rotate: false
+  xy: 1618, 555
+  size: 219, 223
+  orig: 256, 384
+  offset: 18, 84
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_17
+  rotate: false
+  xy: 1622, 912
+  size: 219, 223
+  orig: 256, 384
+  offset: 17, 83
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_18
+  rotate: true
+  xy: 701, 81
+  size: 227, 226
+  orig: 256, 384
+  offset: 15, 82
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_19
+  rotate: true
+  xy: 491, 779
+  size: 228, 227
+  orig: 256, 384
+  offset: 15, 80
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_2
+  rotate: false
+  xy: 722, 779
+  size: 223, 228
+  orig: 256, 384
+  offset: 16, 81
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_20
+  rotate: false
+  xy: 4, 81
+  size: 229, 228
+  orig: 256, 384
+  offset: 14, 79
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_21
+  rotate: false
+  xy: 237, 81
+  size: 229, 228
+  orig: 256, 384
+  offset: 14, 79
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_22
+  rotate: true
+  xy: 525, 1011
+  size: 229, 226
+  orig: 256, 384
+  offset: 14, 81
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_23
+  rotate: false
+  xy: 473, 547
+  size: 230, 227
+  orig: 256, 384
+  offset: 14, 81
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_24
+  rotate: true
+  xy: 470, 312
+  size: 229, 228
+  orig: 256, 384
+  offset: 14, 80
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_25
+  rotate: false
+  xy: 236, 313
+  size: 230, 228
+  orig: 256, 384
+  offset: 13, 80
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_26
+  rotate: false
+  xy: 239, 545
+  size: 230, 229
+  orig: 256, 384
+  offset: 13, 79
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_27
+  rotate: false
+  xy: 256, 778
+  size: 231, 229
+  orig: 256, 384
+  offset: 12, 79
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_28
+  rotate: true
+  xy: 4, 533
+  size: 231, 228
+  orig: 256, 384
+  offset: 12, 79
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_29
+  rotate: false
+  xy: 4, 768
+  size: 231, 229
+  orig: 256, 384
+  offset: 12, 79
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_3
+  rotate: true
+  xy: 1394, 328
+  size: 222, 221
+  orig: 256, 384
+  offset: 17, 84
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_4
+  rotate: false
+  xy: 931, 325
+  size: 223, 224
+  orig: 256, 384
+  offset: 17, 81
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_5
+  rotate: false
+  xy: 949, 902
+  size: 223, 223
+  orig: 256, 384
+  offset: 16, 82
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_6
+  rotate: false
+  xy: 978, 1590
+  size: 222, 224
+  orig: 256, 384
+  offset: 16, 82
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_7
+  rotate: false
+  xy: 1203, 1818
+  size: 220, 224
+  orig: 256, 384
+  offset: 17, 82
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_8
+  rotate: false
+  xy: 1619, 332
+  size: 221, 219
+  orig: 256, 384
+  offset: 17, 85
+  index: -1
+image/weapon/weapon_coin_ef_3/weapon_coin_ef_3_9
+  rotate: false
+  xy: 1652, 1822
+  size: 221, 220
+  orig: 256, 384
+  offset: 18, 85
+  index: -1
+image/weapon/weapon_coin_n_0
+  rotate: true
+  xy: 266, 1237
+  size: 241, 255
+  orig: 512, 768
+  offset: 134, 265
+  index: -1
+
+weapon_coin2.webp
+size: 512,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/explode/coin_fx_explode/coin_fx_explode_10
+  rotate: false
+  xy: 217, 4
+  size: 170, 170
+  orig: 314, 314
+  offset: 64, 64
+  index: -1
+image/explode/coin_fx_explode/coin_fx_explode_11
+  rotate: false
+  xy: 4, 332
+  size: 180, 179
+  orig: 314, 314
+  offset: 59, 58
+  index: -1
+image/explode/coin_fx_explode/coin_fx_explode_4
+  rotate: false
+  xy: 359, 1367
+  size: 127, 131
+  orig: 314, 314
+  offset: 90, 93
+  index: -1
+image/explode/coin_fx_explode/coin_fx_explode_5
+  rotate: false
+  xy: 356, 1183
+  size: 131, 135
+  orig: 314, 314
+  offset: 86, 89
+  index: -1
+image/explode/coin_fx_explode/coin_fx_explode_6
+  rotate: false
+  xy: 226, 625
+  size: 136, 140
+  orig: 314, 314
+  offset: 82, 84
+  index: -1
+image/explode/coin_fx_explode/coin_fx_explode_7
+  rotate: false
+  xy: 226, 769
+  size: 141, 146
+  orig: 314, 314
+  offset: 79, 80
+  index: -1
+image/explode/coin_fx_explode/coin_fx_explode_8
+  rotate: false
+  xy: 226, 1502
+  size: 150, 155
+  orig: 314, 314
+  offset: 74, 74
+  index: -1
+image/explode/coin_fx_explode/coin_fx_explode_9
+  rotate: false
+  xy: 226, 1852
+  size: 160, 163
+  orig: 314, 314
+  offset: 69, 69
+  index: -1
+image/explode/fx_explope/fx_explope_10
+  rotate: true
+  xy: 222, 375
+  size: 206, 146
+  orig: 314, 314
+  offset: 54, 95
+  index: -1
+image/explode/fx_explope/fx_explope_11
+  rotate: false
+  xy: 4, 26
+  size: 209, 148
+  orig: 314, 314
+  offset: 53, 94
+  index: -1
+image/explode/fx_explope/fx_explope_12
+  rotate: false
+  xy: 4, 178
+  size: 213, 150
+  orig: 314, 314
+  offset: 51, 93
+  index: -1
+image/explode/fx_explope/fx_explope_13
+  rotate: false
+  xy: 4, 515
+  size: 215, 151
+  orig: 314, 314
+  offset: 50, 93
+  index: -1
+image/explode/fx_explope/fx_explope_19
+  rotate: true
+  xy: 221, 178
+  size: 193, 157
+  orig: 314, 314
+  offset: 63, 88
+  index: -1
+image/explode/fx_explope/fx_explope_5
+  rotate: true
+  xy: 226, 1154
+  size: 164, 126
+  orig: 314, 314
+  offset: 71, 101
+  index: -1
+image/explode/fx_explope/fx_explope_6
+  rotate: true
+  xy: 226, 1322
+  size: 176, 129
+  orig: 314, 314
+  offset: 65, 101
+  index: -1
+image/explode/fx_explope/fx_explope_7
+  rotate: true
+  xy: 226, 1661
+  size: 187, 134
+  orig: 314, 314
+  offset: 60, 99
+  index: -1
+image/explode/fx_explope/fx_explope_8
+  rotate: true
+  xy: 225, 919
+  size: 195, 141
+  orig: 314, 314
+  offset: 59, 97
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_16
+  rotate: false
+  xy: 4, 1793
+  size: 218, 222
+  orig: 256, 384
+  offset: 19, 84
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_17
+  rotate: false
+  xy: 4, 892
+  size: 217, 222
+  orig: 256, 384
+  offset: 19, 84
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_18
+  rotate: false
+  xy: 4, 1568
+  size: 218, 221
+  orig: 256, 384
+  offset: 18, 84
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_19
+  rotate: false
+  xy: 4, 670
+  size: 218, 218
+  orig: 256, 384
+  offset: 18, 86
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_24
+  rotate: false
+  xy: 4, 1343
+  size: 218, 221
+  orig: 256, 384
+  offset: 16, 84
+  index: -1
+image/weapon/weapon_coin_ef_1/weapon_coin_ef_1_25
+  rotate: false
+  xy: 4, 1118
+  size: 218, 221
+  orig: 256, 384
+  offset: 16, 84
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_13
+  rotate: false
+  xy: 366, 643
+  size: 109, 122
+  orig: 256, 384
+  offset: 67, 133
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_14
+  rotate: false
+  xy: 370, 937
+  size: 104, 120
+  orig: 256, 384
+  offset: 67, 132
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_15
+  rotate: false
+  xy: 373, 523
+  size: 100, 116
+  orig: 256, 384
+  offset: 67, 132
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_7
+  rotate: false
+  xy: 371, 819
+  size: 103, 114
+  orig: 256, 384
+  offset: 85, 146
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_8
+  rotate: false
+  xy: 370, 1061
+  size: 107, 118
+  orig: 256, 384
+  offset: 80, 142
+  index: -1
+image/weapon/weapon_coin_ef_2/weapon_coin_ef_2_9
+  rotate: false
+  xy: 364, 1726
+  size: 110, 122
+  orig: 256, 384
+  offset: 76, 138
+  index: -1

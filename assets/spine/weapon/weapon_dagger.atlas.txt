@@ -1,0 +1,901 @@
+
+weapon_dagger.webp
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/explode/dagger_fx_explode/dagger_fx_explode_0
+  rotate: true
+  xy: 1255, 22
+  size: 58, 153
+  orig: 314, 314
+  offset: 128, 80
+  index: -1
+image/explode/dagger_fx_explode/dagger_fx_explode_1
+  rotate: true
+  xy: 1255, 22
+  size: 58, 153
+  orig: 314, 314
+  offset: 128, 80
+  index: -1
+image/explode/dagger_fx_explode/dagger_fx_explode_2
+  rotate: true
+  xy: 1255, 22
+  size: 58, 153
+  orig: 314, 314
+  offset: 128, 80
+  index: -1
+image/explode/dagger_fx_explode/dagger_fx_explode_12
+  rotate: false
+  xy: 1919, 81
+  size: 119, 191
+  orig: 314, 314
+  offset: 82, 48
+  index: -1
+image/explode/dagger_fx_explode/dagger_fx_explode_16
+  rotate: false
+  xy: 1930, 1822
+  size: 108, 216
+  orig: 314, 314
+  offset: 103, 31
+  index: -1
+image/explode/dagger_fx_explode/dagger_fx_explode_17
+  rotate: false
+  xy: 1926, 1435
+  size: 113, 219
+  orig: 314, 314
+  offset: 101, 30
+  index: -1
+image/explode/dagger_fx_explode/dagger_fx_explode_18
+  rotate: false
+  xy: 1925, 1047
+  size: 117, 223
+  orig: 314, 314
+  offset: 99, 32
+  index: -1
+image/explode/dagger_fx_explode/dagger_fx_explode_19
+  rotate: false
+  xy: 1912, 276
+  size: 123, 229
+  orig: 314, 314
+  offset: 96, 33
+  index: -1
+image/explode/dagger_fx_explode/dagger_fx_explode_3
+  rotate: true
+  xy: 1745, 372
+  size: 58, 153
+  orig: 314, 314
+  offset: 128, 80
+  index: -1
+image/explode/dagger_fx_explode/dagger_fx_explode_4
+  rotate: true
+  xy: 646, 275
+  size: 62, 153
+  orig: 314, 314
+  offset: 124, 80
+  index: -1
+image/explode/dagger_fx_explode/dagger_fx_explode_5
+  rotate: false
+  xy: 1926, 1276
+  size: 66, 155
+  orig: 314, 314
+  offset: 120, 78
+  index: -1
+image/explode/dagger_fx_explode/dagger_fx_explode_6
+  rotate: false
+  xy: 1930, 1659
+  size: 71, 159
+  orig: 314, 314
+  offset: 115, 74
+  index: -1
+image/explode/dagger_fx_explode/dagger_fx_explode_7
+  rotate: true
+  xy: 1088, 4
+  size: 76, 163
+  orig: 314, 314
+  offset: 110, 70
+  index: -1
+image/explode/fx_explope/fx_explope_0
+  rotate: false
+  xy: 445, 1469
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+image/explode/fx_explope/fx_explope_1
+  rotate: false
+  xy: 445, 1469
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+image/explode/fx_explope/fx_explope_2
+  rotate: false
+  xy: 445, 1469
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+image/explode/fx_explope/fx_explope_20
+  rotate: false
+  xy: 445, 1469
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+image/explode/fx_explope/fx_explope_3
+  rotate: false
+  xy: 445, 1469
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+image/explode/fx_explope/fx_explope_19
+  rotate: false
+  xy: 443, 11
+  size: 193, 157
+  orig: 314, 314
+  offset: 63, 88
+  index: -1
+image/explode/fx_explope/fx_explope_7
+  rotate: false
+  xy: 449, 645
+  size: 187, 134
+  orig: 314, 314
+  offset: 60, 99
+  index: -1
+image/weapon/weapon_dagger_add_0
+  rotate: false
+  xy: 4, 1431
+  size: 403, 607
+  orig: 512, 768
+  offset: 52, 91
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_10
+  rotate: false
+  xy: 1614, 1211
+  size: 154, 390
+  orig: 512, 768
+  offset: 187, 184
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_11
+  rotate: false
+  xy: 1585, 332
+  size: 156, 388
+  orig: 512, 768
+  offset: 184, 186
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_12
+  rotate: false
+  xy: 1425, 331
+  size: 156, 389
+  orig: 512, 768
+  offset: 184, 186
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_13
+  rotate: false
+  xy: 1614, 825
+  size: 156, 382
+  orig: 512, 768
+  offset: 184, 188
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_14
+  rotate: true
+  xy: 1527, 173
+  size: 154, 381
+  orig: 512, 768
+  offset: 183, 190
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_15
+  rotate: false
+  xy: 1772, 1658
+  size: 154, 380
+  orig: 512, 768
+  offset: 183, 191
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_16
+  rotate: false
+  xy: 1901, 509
+  size: 136, 379
+  orig: 512, 768
+  offset: 183, 193
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_2
+  rotate: false
+  xy: 648, 786
+  size: 139, 367
+  orig: 512, 768
+  offset: 182, 203
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_3
+  rotate: false
+  xy: 452, 1232
+  size: 146, 365
+  orig: 512, 768
+  offset: 189, 205
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_5
+  rotate: false
+  xy: 1774, 892
+  size: 147, 378
+  orig: 512, 768
+  offset: 189, 194
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_6
+  rotate: false
+  xy: 1772, 1274
+  size: 150, 380
+  orig: 512, 768
+  offset: 189, 192
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_7
+  rotate: false
+  xy: 1745, 434
+  size: 152, 387
+  orig: 512, 768
+  offset: 188, 187
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_8
+  rotate: true
+  xy: 1527, 18
+  size: 151, 388
+  orig: 512, 768
+  offset: 189, 185
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_9
+  rotate: false
+  xy: 1615, 1649
+  size: 153, 389
+  orig: 512, 768
+  offset: 187, 184
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_0
+  rotate: false
+  xy: 826, 1139
+  size: 11, 14
+  orig: 256, 384
+  offset: 124, 259
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_1
+  rotate: false
+  xy: 1006, 1608
+  size: 15, 25
+  orig: 256, 384
+  offset: 121, 248
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_10
+  rotate: false
+  xy: 411, 1481
+  size: 32, 116
+  orig: 256, 384
+  offset: 112, 149
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_11
+  rotate: false
+  xy: 602, 1478
+  size: 32, 116
+  orig: 256, 384
+  offset: 112, 139
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_12
+  rotate: false
+  xy: 602, 1359
+  size: 31, 115
+  orig: 256, 384
+  offset: 112, 130
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_13
+  rotate: false
+  xy: 791, 1039
+  size: 31, 114
+  orig: 256, 384
+  offset: 112, 120
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_14
+  rotate: false
+  xy: 1006, 1927
+  size: 23, 111
+  orig: 256, 384
+  offset: 112, 112
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_15
+  rotate: false
+  xy: 1006, 1823
+  size: 23, 100
+  orig: 256, 384
+  offset: 112, 111
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_16
+  rotate: false
+  xy: 1006, 1722
+  size: 23, 97
+  orig: 256, 384
+  offset: 112, 111
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_17
+  rotate: false
+  xy: 2005, 1665
+  size: 14, 79
+  orig: 256, 384
+  offset: 120, 111
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_18
+  rotate: false
+  xy: 1641, 754
+  size: 13, 67
+  orig: 256, 384
+  offset: 121, 111
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_19
+  rotate: false
+  xy: 803, 281
+  size: 12, 56
+  orig: 256, 384
+  offset: 121, 111
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_2
+  rotate: false
+  xy: 411, 1439
+  size: 16, 38
+  orig: 256, 384
+  offset: 120, 235
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_20
+  rotate: false
+  xy: 431, 1433
+  size: 10, 44
+  orig: 256, 384
+  offset: 122, 111
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_21
+  rotate: false
+  xy: 1025, 1602
+  size: 8, 31
+  orig: 256, 384
+  offset: 123, 111
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_22
+  rotate: false
+  xy: 637, 1456
+  size: 5, 18
+  orig: 256, 384
+  offset: 124, 111
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_23
+  rotate: false
+  xy: 445, 1474
+  size: 1, 3
+  orig: 256, 384
+  offset: 127, 112
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_3
+  rotate: false
+  xy: 791, 783
+  size: 16, 49
+  orig: 256, 384
+  offset: 120, 224
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_4
+  rotate: false
+  xy: 1614, 752
+  size: 23, 69
+  orig: 256, 384
+  offset: 120, 204
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_5
+  rotate: false
+  xy: 2005, 1748
+  size: 24, 70
+  orig: 256, 384
+  offset: 120, 203
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_6
+  rotate: false
+  xy: 1006, 1637
+  size: 25, 81
+  orig: 256, 384
+  offset: 119, 192
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_7
+  rotate: false
+  xy: 791, 836
+  size: 32, 92
+  orig: 256, 384
+  offset: 112, 181
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_8
+  rotate: false
+  xy: 791, 932
+  size: 32, 103
+  orig: 256, 384
+  offset: 112, 170
+  index: -1
+image/weapon/weapon_dagger_ef_2/weapon_dagger_ef_2_9
+  rotate: false
+  xy: 602, 1244
+  size: 32, 111
+  orig: 256, 384
+  offset: 112, 160
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_0
+  rotate: true
+  xy: 4, 6
+  size: 200, 435
+  orig: 512, 768
+  offset: 152, 169
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_1
+  rotate: false
+  xy: 411, 1601
+  size: 199, 437
+  orig: 512, 768
+  offset: 153, 167
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_10
+  rotate: false
+  xy: 844, 1159
+  size: 190, 438
+  orig: 512, 768
+  offset: 159, 169
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_11
+  rotate: false
+  xy: 1232, 1604
+  size: 188, 434
+  orig: 512, 768
+  offset: 160, 171
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_12
+  rotate: false
+  xy: 1424, 1605
+  size: 187, 433
+  orig: 512, 768
+  offset: 161, 171
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_13
+  rotate: false
+  xy: 1230, 283
+  size: 191, 432
+  orig: 512, 768
+  offset: 158, 172
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_14
+  rotate: false
+  xy: 1423, 724
+  size: 187, 434
+  orig: 512, 768
+  offset: 162, 171
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_15
+  rotate: false
+  xy: 1424, 1166
+  size: 186, 435
+  orig: 512, 768
+  offset: 163, 171
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_16
+  rotate: false
+  xy: 1231, 1162
+  size: 189, 435
+  orig: 512, 768
+  offset: 159, 172
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_17
+  rotate: false
+  xy: 1231, 723
+  size: 188, 435
+  orig: 512, 768
+  offset: 159, 173
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_18
+  rotate: false
+  xy: 1036, 275
+  size: 190, 437
+  orig: 512, 768
+  offset: 158, 172
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_19
+  rotate: false
+  xy: 648, 1157
+  size: 192, 437
+  orig: 512, 768
+  offset: 155, 173
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_2
+  rotate: true
+  xy: 4, 210
+  size: 199, 438
+  orig: 512, 768
+  offset: 153, 166
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_20
+  rotate: false
+  xy: 810, 1601
+  size: 192, 437
+  orig: 512, 768
+  offset: 155, 173
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_21
+  rotate: false
+  xy: 842, 716
+  size: 192, 437
+  orig: 512, 768
+  offset: 155, 174
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_22
+  rotate: false
+  xy: 646, 341
+  size: 192, 438
+  orig: 512, 768
+  offset: 155, 174
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_23
+  rotate: false
+  xy: 450, 783
+  size: 194, 440
+  orig: 512, 768
+  offset: 155, 172
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_24
+  rotate: false
+  xy: 446, 172
+  size: 196, 441
+  orig: 512, 768
+  offset: 155, 171
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_25
+  rotate: true
+  xy: 4, 617
+  size: 198, 441
+  orig: 512, 768
+  offset: 154, 171
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_26
+  rotate: true
+  xy: 4, 1227
+  size: 200, 444
+  orig: 512, 768
+  offset: 152, 171
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_27
+  rotate: true
+  xy: 4, 1023
+  size: 200, 442
+  orig: 512, 768
+  offset: 152, 169
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_28
+  rotate: true
+  xy: 4, 819
+  size: 200, 437
+  orig: 512, 768
+  offset: 152, 169
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_29
+  rotate: true
+  xy: 4, 413
+  size: 200, 436
+  orig: 512, 768
+  offset: 152, 169
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_3
+  rotate: false
+  xy: 614, 1598
+  size: 192, 440
+  orig: 512, 768
+  offset: 155, 165
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_4
+  rotate: true
+  xy: 1088, 84
+  size: 187, 435
+  orig: 512, 768
+  offset: 157, 168
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_5
+  rotate: false
+  xy: 1038, 1160
+  size: 189, 437
+  orig: 512, 768
+  offset: 159, 167
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_6
+  rotate: false
+  xy: 1038, 719
+  size: 189, 437
+  orig: 512, 768
+  offset: 159, 168
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_7
+  rotate: false
+  xy: 1038, 1601
+  size: 190, 437
+  orig: 512, 768
+  offset: 159, 169
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_8
+  rotate: false
+  xy: 842, 273
+  size: 190, 439
+  orig: 512, 768
+  offset: 159, 169
+  index: -1
+image/weapon/weapon_dagger_ef_3/weapon_dagger_ef_3_9
+  rotate: true
+  xy: 646, 79
+  size: 190, 438
+  orig: 512, 768
+  offset: 159, 170
+  index: -1
+image/weapon/weapon_dagger_n_0
+  rotate: true
+  xy: 640, 12
+  size: 63, 323
+  orig: 512, 768
+  offset: 224, 222
+  index: -1
+
+weapon_dagger2.webp
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/explode/dagger_fx_explode/dagger_fx_explode_10
+  rotate: true
+  xy: 1430, 23
+  size: 101, 178
+  orig: 314, 314
+  offset: 94, 57
+  index: -1
+image/explode/dagger_fx_explode/dagger_fx_explode_11
+  rotate: true
+  xy: 584, 68
+  size: 113, 184
+  orig: 314, 314
+  offset: 85, 53
+  index: -1
+image/explode/dagger_fx_explode/dagger_fx_explode_13
+  rotate: true
+  xy: 4, 114
+  size: 127, 196
+  orig: 314, 314
+  offset: 76, 44
+  index: -1
+image/explode/dagger_fx_explode/dagger_fx_explode_14
+  rotate: true
+  xy: 1223, 110
+  size: 135, 203
+  orig: 314, 314
+  offset: 71, 39
+  index: -1
+image/explode/dagger_fx_explode/dagger_fx_explode_15
+  rotate: false
+  xy: 1927, 574
+  size: 103, 210
+  orig: 314, 314
+  offset: 106, 34
+  index: -1
+image/explode/dagger_fx_explode/dagger_fx_explode_8
+  rotate: true
+  xy: 4, 26
+  size: 84, 167
+  orig: 314, 314
+  offset: 105, 66
+  index: -1
+image/explode/dagger_fx_explode/dagger_fx_explode_9
+  rotate: true
+  xy: 772, 19
+  size: 103, 171
+  orig: 314, 314
+  offset: 89, 62
+  index: -1
+image/explode/fx_explope/fx_explope_10
+  rotate: false
+  xy: 814, 126
+  size: 206, 146
+  orig: 314, 314
+  offset: 54, 95
+  index: -1
+image/explode/fx_explope/fx_explope_11
+  rotate: false
+  xy: 1653, 130
+  size: 209, 148
+  orig: 314, 314
+  offset: 53, 94
+  index: -1
+image/explode/fx_explope/fx_explope_12
+  rotate: false
+  xy: 1436, 128
+  size: 213, 150
+  orig: 314, 314
+  offset: 51, 93
+  index: -1
+image/explode/fx_explope/fx_explope_13
+  rotate: true
+  xy: 225, 188
+  size: 215, 151
+  orig: 314, 314
+  offset: 50, 93
+  index: -1
+image/explode/fx_explope/fx_explope_14
+  rotate: true
+  xy: 1891, 196
+  size: 218, 153
+  orig: 314, 314
+  offset: 49, 91
+  index: -1
+image/explode/fx_explope/fx_explope_15
+  rotate: true
+  xy: 655, 185
+  size: 219, 155
+  orig: 314, 314
+  offset: 49, 90
+  index: -1
+image/explode/fx_explope/fx_explope_16
+  rotate: false
+  xy: 429, 249
+  size: 222, 156
+  orig: 314, 314
+  offset: 47, 89
+  index: -1
+image/explode/fx_explope/fx_explope_17
+  rotate: false
+  xy: 1212, 249
+  size: 220, 156
+  orig: 314, 314
+  offset: 49, 89
+  index: -1
+image/explode/fx_explope/fx_explope_18
+  rotate: false
+  xy: 4, 245
+  size: 217, 158
+  orig: 314, 314
+  offset: 51, 88
+  index: -1
+image/explode/fx_explope/fx_explope_4
+  rotate: false
+  xy: 1653, 4
+  size: 156, 122
+  orig: 314, 314
+  offset: 73, 101
+  index: -1
+image/explode/fx_explope/fx_explope_5
+  rotate: false
+  xy: 204, 58
+  size: 164, 126
+  orig: 314, 314
+  offset: 71, 101
+  index: -1
+image/explode/fx_explope/fx_explope_6
+  rotate: false
+  xy: 1866, 63
+  size: 176, 129
+  orig: 314, 314
+  offset: 65, 101
+  index: -1
+image/explode/fx_explope/fx_explope_8
+  rotate: false
+  xy: 1024, 104
+  size: 195, 141
+  orig: 314, 314
+  offset: 59, 97
+  index: -1
+image/explode/fx_explope/fx_explope_9
+  rotate: false
+  xy: 380, 102
+  size: 200, 143
+  orig: 314, 314
+  offset: 57, 96
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_0
+  rotate: false
+  xy: 1520, 416
+  size: 132, 368
+  orig: 512, 768
+  offset: 182, 204
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_1
+  rotate: false
+  xy: 978, 417
+  size: 134, 367
+  orig: 512, 768
+  offset: 182, 205
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_17
+  rotate: false
+  xy: 155, 407
+  size: 133, 377
+  orig: 512, 768
+  offset: 182, 195
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_18
+  rotate: false
+  xy: 1251, 410
+  size: 131, 374
+  orig: 512, 768
+  offset: 182, 197
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_19
+  rotate: false
+  xy: 1386, 409
+  size: 130, 375
+  orig: 512, 768
+  offset: 181, 199
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_20
+  rotate: false
+  xy: 1116, 409
+  size: 131, 375
+  orig: 512, 768
+  offset: 180, 200
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_21
+  rotate: false
+  xy: 704, 408
+  size: 132, 376
+  orig: 512, 768
+  offset: 179, 201
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_22
+  rotate: false
+  xy: 292, 408
+  size: 133, 376
+  orig: 512, 768
+  offset: 178, 201
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_23
+  rotate: false
+  xy: 429, 409
+  size: 133, 375
+  orig: 512, 768
+  offset: 179, 200
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_24
+  rotate: false
+  xy: 566, 412
+  size: 134, 372
+  orig: 512, 768
+  offset: 178, 201
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_25
+  rotate: false
+  xy: 840, 414
+  size: 134, 370
+  orig: 512, 768
+  offset: 178, 202
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_26
+  rotate: true
+  xy: 840, 276
+  size: 129, 368
+  orig: 512, 768
+  offset: 183, 202
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_27
+  rotate: true
+  xy: 1520, 282
+  size: 130, 367
+  orig: 512, 768
+  offset: 183, 203
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_28
+  rotate: false
+  xy: 1792, 418
+  size: 131, 366
+  orig: 512, 768
+  offset: 183, 203
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_29
+  rotate: false
+  xy: 1656, 416
+  size: 132, 368
+  orig: 512, 768
+  offset: 182, 203
+  index: -1
+image/weapon/weapon_dagger_ef_1/weapon_dagger_ef_1_4
+  rotate: false
+  xy: 4, 413
+  size: 147, 371
+  orig: 512, 768
+  offset: 189, 200
+  index: -1

@@ -1,0 +1,736 @@
+
+char_smith_power.webp
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/power_dot/strike_power_dot_B_16
+  rotate: true
+  xy: 1711, 1612
+  size: 407, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_17
+  rotate: false
+  xy: 628, 98
+  size: 407, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_2
+  rotate: false
+  xy: 4, 1064
+  size: 432, 247
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_40
+  rotate: false
+  xy: 4, 4
+  size: 407, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_41
+  rotate: false
+  xy: 1039, 4
+  size: 407, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_42
+  rotate: false
+  xy: 1450, 4
+  size: 407, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_F_19
+  rotate: true
+  xy: 628, 344
+  size: 470, 744
+  orig: 800, 1400
+  offset: 168, 656
+  index: -1
+image/power_dot/strike_power_dot_F_22
+  rotate: true
+  xy: 4, 250
+  size: 565, 620
+  orig: 800, 1400
+  offset: 168, 631
+  index: -1
+image/power_dot/strike_power_dot_F_23
+  rotate: true
+  xy: 1376, 250
+  size: 564, 620
+  orig: 800, 1400
+  offset: 168, 632
+  index: -1
+image/power_dot/strike_power_dot_F_3
+  rotate: true
+  xy: 1133, 1387
+  size: 632, 574
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_35
+  rotate: true
+  xy: 1188, 818
+  size: 565, 621
+  orig: 800, 1400
+  offset: 168, 632
+  index: -1
+image/power_dot/strike_power_dot_F_37
+  rotate: false
+  xy: 544, 1398
+  size: 585, 621
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_38
+  rotate: true
+  xy: 544, 819
+  size: 564, 640
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_4
+  rotate: false
+  xy: 4, 1315
+  size: 536, 704
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+
+char_smith_power2.webp
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/power_dot/strike_power_dot_B_43
+  rotate: false
+  xy: 4, 1141
+  size: 407, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_44
+  rotate: false
+  xy: 1446, 5
+  size: 406, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_45
+  rotate: false
+  xy: 4, 4
+  size: 406, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_46
+  rotate: false
+  xy: 4, 895
+  size: 407, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_47
+  rotate: true
+  xy: 1711, 1598
+  size: 407, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_48
+  rotate: false
+  xy: 624, 5
+  size: 407, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_49
+  rotate: false
+  xy: 1035, 5
+  size: 407, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_F_24
+  rotate: false
+  xy: 573, 1388
+  size: 565, 617
+  orig: 800, 1400
+  offset: 168, 632
+  index: -1
+image/power_dot/strike_power_dot_F_25
+  rotate: true
+  xy: 624, 251
+  size: 564, 617
+  orig: 800, 1400
+  offset: 168, 632
+  index: -1
+image/power_dot/strike_power_dot_F_26
+  rotate: true
+  xy: 573, 819
+  size: 565, 616
+  orig: 800, 1400
+  offset: 168, 632
+  index: -1
+image/power_dot/strike_power_dot_F_28
+  rotate: true
+  xy: 1245, 251
+  size: 564, 617
+  orig: 800, 1400
+  offset: 168, 631
+  index: -1
+image/power_dot/strike_power_dot_F_31
+  rotate: true
+  xy: 1193, 819
+  size: 565, 616
+  orig: 800, 1400
+  offset: 168, 631
+  index: -1
+image/power_dot/strike_power_dot_F_32
+  rotate: true
+  xy: 4, 250
+  size: 565, 616
+  orig: 800, 1400
+  offset: 168, 631
+  index: -1
+image/power_dot/strike_power_dot_F_33
+  rotate: false
+  xy: 1142, 1388
+  size: 565, 617
+  orig: 800, 1400
+  offset: 168, 631
+  index: -1
+image/power_dot/strike_power_dot_F_34
+  rotate: false
+  xy: 4, 1387
+  size: 565, 618
+  orig: 800, 1400
+  offset: 168, 632
+  index: -1
+
+char_smith_power3.webp
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/power_dot/strike_power_dot_F_18
+  rotate: true
+  xy: 1139, 165
+  size: 447, 744
+  orig: 800, 1400
+  offset: 168, 656
+  index: -1
+image/power_dot/strike_power_dot_F_21
+  rotate: false
+  xy: 572, 4
+  size: 563, 611
+  orig: 800, 1400
+  offset: 168, 631
+  index: -1
+image/power_dot/strike_power_dot_F_27
+  rotate: false
+  xy: 4, 1361
+  size: 564, 616
+  orig: 800, 1400
+  offset: 168, 632
+  index: -1
+image/power_dot/strike_power_dot_F_29
+  rotate: false
+  xy: 4, 741
+  size: 564, 616
+  orig: 800, 1400
+  offset: 168, 632
+  index: -1
+image/power_dot/strike_power_dot_F_30
+  rotate: false
+  xy: 4, 121
+  size: 564, 616
+  orig: 800, 1400
+  offset: 168, 631
+  index: -1
+image/power_dot/strike_power_dot_F_36
+  rotate: false
+  xy: 572, 1365
+  size: 567, 612
+  orig: 800, 1400
+  offset: 168, 652
+  index: -1
+image/power_dot/strike_power_dot_F_40
+  rotate: false
+  xy: 572, 619
+  size: 464, 742
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_41
+  rotate: true
+  xy: 1143, 1510
+  size: 467, 724
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_5
+  rotate: false
+  xy: 1139, 616
+  size: 454, 745
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_6
+  rotate: false
+  xy: 1597, 761
+  size: 411, 745
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+
+char_smith_power4.webp
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/power_dot/strike_power_dot_F_14
+  rotate: true
+  xy: 729, 453
+  size: 401, 702
+  orig: 800, 1400
+  offset: 168, 657
+  index: -1
+image/power_dot/strike_power_dot_F_15
+  rotate: true
+  xy: 4, 853
+  size: 406, 721
+  orig: 800, 1400
+  offset: 168, 656
+  index: -1
+image/power_dot/strike_power_dot_F_16
+  rotate: false
+  xy: 1559, 1238
+  size: 406, 726
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_17
+  rotate: true
+  xy: 729, 858
+  size: 401, 724
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_2
+  rotate: false
+  xy: 1027, 1397
+  size: 528, 567
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_20
+  rotate: false
+  xy: 4, 1380
+  size: 563, 584
+  orig: 800, 1400
+  offset: 168, 627
+  index: -1
+image/power_dot/strike_power_dot_F_39
+  rotate: false
+  xy: 571, 1263
+  size: 452, 701
+  orig: 800, 1400
+  offset: 168, 656
+  index: -1
+image/power_dot/strike_power_dot_F_42
+  rotate: false
+  xy: 1457, 618
+  size: 465, 616
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_43
+  rotate: false
+  xy: 1435, 4
+  size: 453, 610
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_44
+  rotate: true
+  xy: 4, 21
+  size: 432, 611
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_45
+  rotate: true
+  xy: 619, 22
+  size: 427, 614
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_7
+  rotate: true
+  xy: 4, 457
+  size: 392, 715
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+
+char_smith_power5.webp
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/power_dot/strike_power_dot_B_12
+  rotate: false
+  xy: 408, 11
+  size: 398, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_13
+  rotate: false
+  xy: 4, 403
+  size: 403, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_14
+  rotate: false
+  xy: 4, 157
+  size: 400, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_15
+  rotate: true
+  xy: 1726, 1634
+  size: 402, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_39
+  rotate: true
+  xy: 1795, 250
+  size: 402, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_7
+  rotate: false
+  xy: 1624, 4
+  size: 397, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_8
+  rotate: false
+  xy: 1220, 16
+  size: 400, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_9
+  rotate: false
+  xy: 810, 11
+  size: 398, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_F_0
+  rotate: true
+  xy: 632, 257
+  size: 397, 584
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_1
+  rotate: true
+  xy: 1220, 262
+  size: 390, 571
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_10
+  rotate: true
+  xy: 4, 649
+  size: 374, 624
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_11
+  rotate: true
+  xy: 1292, 656
+  size: 374, 625
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_12
+  rotate: true
+  xy: 1296, 1034
+  size: 385, 636
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_13
+  rotate: true
+  xy: 4, 1027
+  size: 392, 657
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_46
+  rotate: false
+  xy: 866, 1422
+  size: 426, 614
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_47
+  rotate: false
+  xy: 1296, 1423
+  size: 426, 613
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_48
+  rotate: false
+  xy: 4, 1423
+  size: 427, 613
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_49
+  rotate: false
+  xy: 435, 1423
+  size: 427, 613
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_8
+  rotate: true
+  xy: 665, 1038
+  size: 380, 620
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+image/power_dot/strike_power_dot_F_9
+  rotate: true
+  xy: 665, 658
+  size: 376, 623
+  orig: 800, 1400
+  offset: 168, 655
+  index: -1
+
+char_smith_power6.webp
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/power_dot/strike_power_dot_B_0
+  rotate: false
+  xy: 1198, 1234
+  size: 384, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_1
+  rotate: false
+  xy: 769, 988
+  size: 373, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_10
+  rotate: false
+  xy: 4, 1234
+  size: 396, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_11
+  rotate: false
+  xy: 404, 1234
+  size: 395, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_18
+  rotate: false
+  xy: 1523, 988
+  size: 370, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_19
+  rotate: false
+  xy: 1461, 742
+  size: 344, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_20
+  rotate: false
+  xy: 387, 989
+  size: 378, 241
+  orig: 800, 1400
+  offset: 168, 455
+  index: -1
+image/power_dot/strike_power_dot_B_21
+  rotate: false
+  xy: 1108, 742
+  size: 349, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_22
+  rotate: false
+  xy: 4, 4
+  size: 329, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_23
+  rotate: false
+  xy: 1351, 250
+  size: 331, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_24
+  rotate: true
+  xy: 1723, 406
+  size: 332, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_25
+  rotate: false
+  xy: 343, 251
+  size: 332, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_26
+  rotate: false
+  xy: 1049, 496
+  size: 333, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_27
+  rotate: false
+  xy: 1386, 496
+  size: 333, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_28
+  rotate: false
+  xy: 4, 250
+  size: 332, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_29
+  rotate: false
+  xy: 679, 250
+  size: 332, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_3
+  rotate: false
+  xy: 387, 743
+  size: 363, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_30
+  rotate: false
+  xy: 1015, 250
+  size: 332, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_31
+  rotate: false
+  xy: 1686, 160
+  size: 331, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_32
+  rotate: false
+  xy: 340, 5
+  size: 331, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_33
+  rotate: false
+  xy: 711, 496
+  size: 334, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_34
+  rotate: false
+  xy: 4, 496
+  size: 335, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_35
+  rotate: false
+  xy: 369, 497
+  size: 338, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_36
+  rotate: false
+  xy: 754, 742
+  size: 350, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_37
+  rotate: false
+  xy: 4, 742
+  size: 361, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_38
+  rotate: false
+  xy: 1586, 1234
+  size: 380, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_4
+  rotate: false
+  xy: 1146, 988
+  size: 373, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_5
+  rotate: false
+  xy: 4, 988
+  size: 379, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1
+image/power_dot/strike_power_dot_B_6
+  rotate: false
+  xy: 803, 1234
+  size: 391, 242
+  orig: 800, 1400
+  offset: 168, 454
+  index: -1

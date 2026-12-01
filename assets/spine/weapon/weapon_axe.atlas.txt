@@ -1,0 +1,886 @@
+
+weapon_axe.webp
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/explode/axe_fx_explode/axe_fx_explode_0
+  rotate: true
+  xy: 1223, 1174
+  size: 88, 149
+  orig: 314, 314
+  offset: 125, 85
+  index: -1
+image/explode/axe_fx_explode/axe_fx_explode_1
+  rotate: true
+  xy: 1223, 1174
+  size: 88, 149
+  orig: 314, 314
+  offset: 125, 85
+  index: -1
+image/explode/axe_fx_explode/axe_fx_explode_2
+  rotate: true
+  xy: 1223, 1174
+  size: 88, 149
+  orig: 314, 314
+  offset: 125, 85
+  index: -1
+image/explode/axe_fx_explode/axe_fx_explode_12
+  rotate: false
+  xy: 1865, 120
+  size: 167, 198
+  orig: 314, 314
+  offset: 78, 54
+  index: -1
+image/explode/axe_fx_explode/axe_fx_explode_13
+  rotate: true
+  xy: 567, 1426
+  size: 179, 205
+  orig: 314, 314
+  offset: 71, 48
+  index: -1
+image/explode/axe_fx_explode/axe_fx_explode_17
+  rotate: false
+  xy: 1799, 322
+  size: 222, 242
+  orig: 314, 314
+  offset: 46, 20
+  index: -1
+image/explode/axe_fx_explode/axe_fx_explode_18
+  rotate: false
+  xy: 1799, 568
+  size: 231, 251
+  orig: 314, 314
+  offset: 40, 13
+  index: -1
+image/explode/axe_fx_explode/axe_fx_explode_19
+  rotate: false
+  xy: 1795, 1783
+  size: 241, 260
+  orig: 314, 314
+  offset: 34, 6
+  index: -1
+image/explode/axe_fx_explode/axe_fx_explode_3
+  rotate: true
+  xy: 1477, 731
+  size: 88, 149
+  orig: 314, 314
+  offset: 125, 85
+  index: -1
+image/explode/axe_fx_explode/axe_fx_explode_4
+  rotate: true
+  xy: 1066, 1616
+  size: 91, 149
+  orig: 314, 314
+  offset: 122, 85
+  index: -1
+image/explode/axe_fx_explode/axe_fx_explode_5
+  rotate: true
+  xy: 913, 1610
+  size: 97, 149
+  orig: 314, 314
+  offset: 119, 85
+  index: -1
+image/explode/axe_fx_explode/axe_fx_explode_6
+  rotate: false
+  xy: 776, 1453
+  size: 105, 152
+  orig: 314, 314
+  offset: 114, 85
+  index: -1
+image/explode/fx_explope/fx_explope_11
+  rotate: false
+  xy: 1804, 824
+  size: 209, 148
+  orig: 314, 314
+  offset: 53, 94
+  index: -1
+image/explode/fx_explope/fx_explope_13
+  rotate: true
+  xy: 1881, 1342
+  size: 215, 151
+  orig: 314, 314
+  offset: 50, 93
+  index: -1
+image/explode/fx_explope/fx_explope_14
+  rotate: true
+  xy: 1881, 1561
+  size: 218, 153
+  orig: 314, 314
+  offset: 49, 91
+  index: -1
+image/explode/fx_explope/fx_explope_15
+  rotate: false
+  xy: 1112, 20
+  size: 219, 155
+  orig: 314, 314
+  offset: 49, 90
+  index: -1
+image/explode/fx_explope/fx_explope_16
+  rotate: false
+  xy: 441, 13
+  size: 222, 156
+  orig: 314, 314
+  offset: 47, 89
+  index: -1
+image/explode/fx_explope/fx_explope_17
+  rotate: false
+  xy: 667, 13
+  size: 220, 156
+  orig: 314, 314
+  offset: 49, 89
+  index: -1
+image/explode/fx_explope/fx_explope_18
+  rotate: false
+  xy: 891, 17
+  size: 217, 158
+  orig: 314, 314
+  offset: 51, 88
+  index: -1
+image/explode/fx_explope/fx_explope_20
+  rotate: false
+  xy: 567, 1421
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+image/explode/fx_explope/fx_explope_6
+  rotate: true
+  xy: 1335, 13
+  size: 176, 129
+  orig: 314, 314
+  offset: 65, 101
+  index: -1
+image/weapon/weapon_axe_add_0
+  rotate: false
+  xy: 4, 1420
+  size: 559, 623
+  orig: 627, 627
+  offset: 34, 4
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_26
+  rotate: true
+  xy: 1472, 4
+  size: 263, 389
+  orig: 627, 627
+  offset: 178, 130
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_0
+  rotate: false
+  xy: 826, 1425
+  size: 5, 8
+  orig: 314, 314
+  offset: 154, 81
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_1
+  rotate: false
+  xy: 826, 1437
+  size: 8, 12
+  orig: 314, 314
+  offset: 152, 81
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_10
+  rotate: false
+  xy: 1084, 1090
+  size: 56, 65
+  orig: 314, 314
+  offset: 125, 101
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_11
+  rotate: false
+  xy: 1718, 753
+  size: 69, 66
+  orig: 314, 314
+  offset: 119, 108
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_12
+  rotate: false
+  xy: 1954, 46
+  size: 77, 70
+  orig: 314, 314
+  offset: 115, 115
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_13
+  rotate: false
+  xy: 1630, 747
+  size: 84, 72
+  orig: 314, 314
+  offset: 112, 123
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_14
+  rotate: false
+  xy: 1242, 637
+  size: 86, 74
+  orig: 314, 314
+  offset: 112, 131
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_15
+  rotate: false
+  xy: 1376, 1186
+  size: 89, 76
+  orig: 314, 314
+  offset: 111, 139
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_16
+  rotate: false
+  xy: 989, 1078
+  size: 91, 77
+  orig: 314, 314
+  offset: 111, 147
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_17
+  rotate: false
+  xy: 894, 1077
+  size: 91, 78
+  orig: 314, 314
+  offset: 111, 153
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_18
+  rotate: false
+  xy: 1148, 636
+  size: 90, 75
+  orig: 314, 314
+  offset: 112, 157
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_19
+  rotate: false
+  xy: 1332, 640
+  size: 88, 71
+  orig: 314, 314
+  offset: 114, 161
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_2
+  rotate: false
+  xy: 801, 1429
+  size: 21, 20
+  orig: 314, 314
+  offset: 146, 81
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_20
+  rotate: false
+  xy: 1865, 51
+  size: 85, 65
+  orig: 314, 314
+  offset: 117, 167
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_21
+  rotate: false
+  xy: 1795, 1720
+  size: 80, 59
+  orig: 314, 314
+  offset: 122, 173
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_22
+  rotate: false
+  xy: 1881, 1285
+  size: 71, 53
+  orig: 314, 314
+  offset: 131, 179
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_23
+  rotate: false
+  xy: 1956, 1292
+  size: 48, 46
+  orig: 314, 314
+  offset: 154, 186
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_24
+  rotate: false
+  xy: 1989, 1065
+  size: 27, 38
+  orig: 314, 314
+  offset: 175, 194
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_3
+  rotate: false
+  xy: 776, 1422
+  size: 21, 27
+  orig: 314, 314
+  offset: 146, 81
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_4
+  rotate: false
+  xy: 1989, 979
+  size: 21, 35
+  orig: 314, 314
+  offset: 146, 81
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_5
+  rotate: false
+  xy: 1989, 1018
+  size: 21, 43
+  orig: 314, 314
+  offset: 146, 81
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_6
+  rotate: false
+  xy: 1989, 1107
+  size: 21, 51
+  orig: 314, 314
+  offset: 146, 81
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_7
+  rotate: false
+  xy: 1989, 1162
+  size: 21, 59
+  orig: 314, 314
+  offset: 146, 81
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_8
+  rotate: false
+  xy: 1989, 1225
+  size: 21, 63
+  orig: 314, 314
+  offset: 146, 85
+  index: -1
+image/weapon/weapon_axe_ef_2/weapon_axe_ef_2_9
+  rotate: false
+  xy: 1424, 648
+  size: 29, 63
+  orig: 314, 314
+  offset: 138, 93
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_0
+  rotate: false
+  xy: 446, 173
+  size: 343, 443
+  orig: 627, 627
+  offset: 149, 99
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_29
+  rotate: false
+  xy: 446, 173
+  size: 343, 443
+  orig: 627, 627
+  offset: 149, 99
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_1
+  rotate: true
+  xy: 4, 699
+  size: 356, 445
+  orig: 627, 627
+  offset: 139, 99
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_14
+  rotate: false
+  xy: 1550, 1281
+  size: 327, 433
+  orig: 627, 627
+  offset: 144, 105
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_15
+  rotate: true
+  xy: 4, 9
+  size: 327, 433
+  orig: 627, 627
+  offset: 144, 105
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_19
+  rotate: false
+  xy: 1472, 271
+  size: 323, 440
+  orig: 627, 627
+  offset: 148, 105
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_2
+  rotate: true
+  xy: 4, 1059
+  size: 357, 445
+  orig: 627, 627
+  offset: 138, 99
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_20
+  rotate: false
+  xy: 1477, 823
+  size: 323, 439
+  orig: 627, 627
+  offset: 148, 107
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_21
+  rotate: false
+  xy: 1223, 1266
+  size: 323, 441
+  orig: 627, 627
+  offset: 148, 106
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_22
+  rotate: false
+  xy: 1148, 715
+  size: 325, 440
+  orig: 627, 627
+  offset: 147, 107
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_23
+  rotate: false
+  xy: 894, 1159
+  size: 325, 446
+  orig: 627, 627
+  offset: 147, 101
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_24
+  rotate: true
+  xy: 1353, 1718
+  size: 325, 438
+  orig: 627, 627
+  offset: 147, 102
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_26
+  rotate: false
+  xy: 1136, 193
+  size: 332, 434
+  orig: 627, 627
+  offset: 146, 103
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_27
+  rotate: true
+  xy: 913, 1711
+  size: 332, 436
+  orig: 627, 627
+  offset: 146, 102
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_28
+  rotate: false
+  xy: 812, 631
+  size: 332, 439
+  orig: 627, 627
+  offset: 146, 101
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_3
+  rotate: true
+  xy: 4, 340
+  size: 355, 438
+  orig: 627, 627
+  offset: 138, 101
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_4
+  rotate: false
+  xy: 453, 620
+  size: 355, 435
+  orig: 627, 627
+  offset: 138, 101
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_5
+  rotate: false
+  xy: 567, 1609
+  size: 342, 434
+  orig: 627, 627
+  offset: 150, 102
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_6
+  rotate: true
+  xy: 453, 1074
+  size: 342, 437
+  orig: 627, 627
+  offset: 150, 102
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_7
+  rotate: false
+  xy: 793, 179
+  size: 339, 437
+  orig: 627, 627
+  offset: 150, 104
+  index: -1
+image/weapon/weapon_axe_n_0
+  rotate: false
+  xy: 1804, 976
+  size: 181, 301
+  orig: 627, 627
+  offset: 223, 162
+  index: -1
+
+weapon_axe2.webp
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/explode/axe_fx_explode/axe_fx_explode_10
+  rotate: true
+  xy: 419, 21
+  size: 145, 182
+  orig: 314, 314
+  offset: 90, 66
+  index: -1
+image/explode/axe_fx_explode/axe_fx_explode_11
+  rotate: true
+  xy: 1253, 16
+  size: 156, 190
+  orig: 314, 314
+  offset: 84, 60
+  index: -1
+image/explode/axe_fx_explode/axe_fx_explode_14
+  rotate: true
+  xy: 4, 4
+  size: 190, 212
+  orig: 314, 314
+  offset: 65, 41
+  index: -1
+image/explode/axe_fx_explode/axe_fx_explode_15
+  rotate: false
+  xy: 829, 1018
+  size: 200, 223
+  orig: 314, 314
+  offset: 59, 34
+  index: -1
+image/explode/axe_fx_explode/axe_fx_explode_16
+  rotate: false
+  xy: 436, 1334
+  size: 212, 233
+  orig: 314, 314
+  offset: 52, 27
+  index: -1
+image/explode/axe_fx_explode/axe_fx_explode_7
+  rotate: false
+  xy: 271, 810
+  size: 115, 159
+  orig: 314, 314
+  offset: 108, 81
+  index: -1
+image/explode/axe_fx_explode/axe_fx_explode_9
+  rotate: true
+  xy: 858, 32
+  size: 135, 175
+  orig: 314, 314
+  offset: 96, 71
+  index: -1
+image/explode/fx_explope/fx_explope_10
+  rotate: false
+  xy: 1043, 26
+  size: 206, 146
+  orig: 314, 314
+  offset: 54, 95
+  index: -1
+image/explode/fx_explope/fx_explope_12
+  rotate: false
+  xy: 1558, 23
+  size: 213, 150
+  orig: 314, 314
+  offset: 51, 93
+  index: -1
+image/explode/fx_explope/fx_explope_19
+  rotate: false
+  xy: 1775, 16
+  size: 193, 157
+  orig: 314, 314
+  offset: 63, 88
+  index: -1
+image/explode/fx_explope/fx_explope_4
+  rotate: true
+  xy: 1043, 276
+  size: 156, 122
+  orig: 314, 314
+  offset: 73, 101
+  index: -1
+image/explode/fx_explope/fx_explope_7
+  rotate: true
+  xy: 1875, 1054
+  size: 187, 134
+  orig: 314, 314
+  offset: 60, 99
+  index: -1
+image/explode/fx_explope/fx_explope_8
+  rotate: false
+  xy: 220, 25
+  size: 195, 141
+  orig: 314, 314
+  offset: 59, 97
+  index: -1
+image/explode/fx_explope/fx_explope_9
+  rotate: false
+  xy: 654, 24
+  size: 200, 143
+  orig: 314, 314
+  offset: 57, 96
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_0
+  rotate: true
+  xy: 659, 171
+  size: 261, 380
+  orig: 627, 627
+  offset: 180, 130
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_1
+  rotate: false
+  xy: 4, 198
+  size: 262, 381
+  orig: 627, 627
+  offset: 180, 129
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_10
+  rotate: true
+  xy: 1171, 440
+  size: 259, 386
+  orig: 627, 627
+  offset: 186, 131
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_17
+  rotate: true
+  xy: 829, 703
+  size: 268, 383
+  orig: 627, 627
+  offset: 173, 133
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_18
+  rotate: true
+  xy: 1486, 973
+  size: 268, 385
+  orig: 627, 627
+  offset: 173, 133
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_19
+  rotate: true
+  xy: 394, 703
+  size: 267, 384
+  orig: 627, 627
+  offset: 174, 133
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_2
+  rotate: true
+  xy: 270, 170
+  size: 261, 380
+  orig: 627, 627
+  offset: 181, 131
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_20
+  rotate: true
+  xy: 1216, 703
+  size: 266, 385
+  orig: 627, 627
+  offset: 175, 133
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_21
+  rotate: true
+  xy: 271, 435
+  size: 264, 384
+  orig: 627, 627
+  offset: 176, 132
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_22
+  rotate: true
+  xy: 782, 436
+  size: 263, 385
+  orig: 627, 627
+  offset: 177, 132
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_23
+  rotate: false
+  xy: 4, 583
+  size: 263, 386
+  orig: 627, 627
+  offset: 178, 132
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_24
+  rotate: true
+  xy: 1605, 707
+  size: 262, 388
+  orig: 627, 627
+  offset: 179, 131
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_25
+  rotate: true
+  xy: 1605, 441
+  size: 262, 387
+  orig: 627, 627
+  offset: 179, 131
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_27
+  rotate: true
+  xy: 1093, 975
+  size: 266, 389
+  orig: 627, 627
+  offset: 175, 131
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_28
+  rotate: true
+  xy: 436, 974
+  size: 267, 389
+  orig: 627, 627
+  offset: 174, 131
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_29
+  rotate: true
+  xy: 4, 973
+  size: 266, 386
+  orig: 627, 627
+  offset: 175, 131
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_4
+  rotate: true
+  xy: 1561, 177
+  size: 260, 383
+  orig: 627, 627
+  offset: 181, 130
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_6
+  rotate: true
+  xy: 1171, 176
+  size: 260, 383
+  orig: 627, 627
+  offset: 181, 130
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_10
+  rotate: true
+  xy: 1093, 1245
+  size: 322, 430
+  orig: 627, 627
+  offset: 149, 106
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_11
+  rotate: true
+  xy: 1527, 1245
+  size: 322, 429
+  orig: 627, 627
+  offset: 149, 107
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_12
+  rotate: true
+  xy: 660, 1245
+  size: 323, 429
+  orig: 627, 627
+  offset: 147, 107
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_13
+  rotate: false
+  xy: 988, 1576
+  size: 326, 429
+  orig: 627, 627
+  offset: 145, 107
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_16
+  rotate: false
+  xy: 660, 1572
+  size: 324, 433
+  orig: 627, 627
+  offset: 146, 105
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_17
+  rotate: false
+  xy: 1318, 1571
+  size: 320, 434
+  orig: 627, 627
+  offset: 150, 105
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_18
+  rotate: false
+  xy: 4, 1568
+  size: 323, 437
+  orig: 627, 627
+  offset: 149, 106
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_25
+  rotate: false
+  xy: 331, 1571
+  size: 325, 434
+  orig: 627, 627
+  offset: 147, 103
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_8
+  rotate: false
+  xy: 1642, 1573
+  size: 321, 432
+  orig: 627, 627
+  offset: 150, 105
+  index: -1
+image/weapon/weapon_axe_ef_3/weapon_axe_ef_3_9
+  rotate: true
+  xy: 4, 1243
+  size: 321, 428
+  orig: 627, 627
+  offset: 150, 106
+  index: -1
+
+weapon_axe3.webp
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/explode/axe_fx_explode/axe_fx_explode_8
+  rotate: false
+  xy: 387, 91
+  size: 125, 167
+  orig: 314, 314
+  offset: 102, 76
+  index: -1
+image/explode/fx_explope/fx_explope_5
+  rotate: true
+  xy: 1681, 100
+  size: 164, 126
+  orig: 314, 314
+  offset: 71, 101
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_11
+  rotate: true
+  xy: 4, 4
+  size: 254, 379
+  orig: 627, 627
+  offset: 187, 133
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_12
+  rotate: false
+  xy: 268, 262
+  size: 254, 389
+  orig: 627, 627
+  offset: 187, 130
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_13
+  rotate: true
+  xy: 913, 10
+  size: 253, 382
+  orig: 627, 627
+  offset: 188, 131
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_14
+  rotate: false
+  xy: 1568, 268
+  size: 253, 383
+  orig: 627, 627
+  offset: 188, 131
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_15
+  rotate: true
+  xy: 526, 12
+  size: 253, 383
+  orig: 627, 627
+  offset: 188, 132
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_16
+  rotate: false
+  xy: 1311, 267
+  size: 253, 384
+  orig: 627, 627
+  offset: 188, 132
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_3
+  rotate: false
+  xy: 526, 271
+  size: 260, 380
+  orig: 627, 627
+  offset: 181, 131
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_5
+  rotate: false
+  xy: 4, 270
+  size: 260, 381
+  orig: 627, 627
+  offset: 181, 131
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_7
+  rotate: false
+  xy: 790, 269
+  size: 258, 382
+  orig: 627, 627
+  offset: 182, 132
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_8
+  rotate: true
+  xy: 1299, 8
+  size: 255, 378
+  orig: 627, 627
+  offset: 186, 131
+  index: -1
+image/weapon/weapon_axe_ef_1/weapon_axe_ef_1_9
+  rotate: false
+  xy: 1052, 267
+  size: 255, 384
+  orig: 627, 627
+  offset: 185, 132
+  index: -1

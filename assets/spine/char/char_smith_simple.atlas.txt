@@ -1,0 +1,450 @@
+
+char_smith_simple.webp
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/simple_dot/v2_simlpe_dot_f_11
+  rotate: false
+  xy: 4, 653
+  size: 578, 645
+  orig: 720, 1400
+  offset: 129, 632
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_12
+  rotate: false
+  xy: 4, 4
+  size: 578, 645
+  orig: 720, 1400
+  offset: 129, 632
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_13
+  rotate: false
+  xy: 586, 667
+  size: 578, 644
+  orig: 720, 1400
+  offset: 129, 632
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_14
+  rotate: false
+  xy: 583, 1315
+  size: 578, 645
+  orig: 720, 1400
+  offset: 129, 632
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_15
+  rotate: false
+  xy: 586, 19
+  size: 578, 644
+  orig: 720, 1400
+  offset: 129, 633
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_16
+  rotate: false
+  xy: 1165, 1316
+  size: 578, 644
+  orig: 720, 1400
+  offset: 129, 633
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_17
+  rotate: false
+  xy: 1168, 668
+  size: 578, 644
+  orig: 720, 1400
+  offset: 129, 633
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_18
+  rotate: false
+  xy: 1168, 20
+  size: 578, 644
+  orig: 720, 1400
+  offset: 129, 633
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_3
+  rotate: false
+  xy: 4, 1302
+  size: 575, 658
+  orig: 720, 1400
+  offset: 129, 622
+  index: -1
+
+char_smith_simple2.webp
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/simple_dot/v2_simlpe_dot_f_10
+  rotate: false
+  xy: 4, 4
+  size: 577, 645
+  orig: 720, 1400
+  offset: 129, 632
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_19
+  rotate: false
+  xy: 4, 1301
+  size: 578, 644
+  orig: 720, 1400
+  offset: 129, 633
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_20
+  rotate: false
+  xy: 4, 653
+  size: 578, 644
+  orig: 720, 1400
+  offset: 129, 633
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_4
+  rotate: false
+  xy: 1166, 8
+  size: 575, 643
+  orig: 720, 1400
+  offset: 129, 639
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_5
+  rotate: false
+  xy: 1167, 669
+  size: 576, 635
+  orig: 720, 1400
+  offset: 129, 649
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_6
+  rotate: false
+  xy: 1167, 1308
+  size: 578, 637
+  orig: 720, 1400
+  offset: 129, 645
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_7
+  rotate: false
+  xy: 586, 655
+  size: 577, 641
+  orig: 720, 1400
+  offset: 129, 639
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_8
+  rotate: false
+  xy: 585, 4
+  size: 577, 645
+  orig: 720, 1400
+  offset: 129, 634
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_9
+  rotate: false
+  xy: 586, 1300
+  size: 577, 645
+  orig: 720, 1400
+  offset: 129, 632
+  index: -1
+
+char_smith_simple3.webp
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/simple_dot/v2_simlpe_dot_b_19
+  rotate: true
+  xy: 1627, 1568
+  size: 415, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_20
+  rotate: true
+  xy: 1584, 453
+  size: 415, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_0
+  rotate: true
+  xy: 1054, 872
+  size: 487, 722
+  orig: 720, 1400
+  offset: 129, 656
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_1
+  rotate: false
+  xy: 583, 1219
+  size: 467, 764
+  orig: 720, 1400
+  offset: 129, 615
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_2
+  rotate: false
+  xy: 512, 594
+  size: 449, 621
+  orig: 720, 1400
+  offset: 129, 656
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_21
+  rotate: false
+  xy: 4, 1349
+  size: 575, 634
+  orig: 720, 1400
+  offset: 129, 643
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_22
+  rotate: false
+  xy: 1054, 1363
+  size: 569, 620
+  orig: 720, 1400
+  offset: 129, 656
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_23
+  rotate: false
+  xy: 4, 726
+  size: 504, 619
+  orig: 720, 1400
+  offset: 129, 656
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_25
+  rotate: true
+  xy: 4, 161
+  size: 429, 617
+  orig: 720, 1400
+  offset: 129, 656
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_26
+  rotate: true
+  xy: 965, 437
+  size: 431, 615
+  orig: 720, 1400
+  offset: 129, 656
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_27
+  rotate: true
+  xy: 625, 4
+  size: 429, 615
+  orig: 720, 1400
+  offset: 129, 656
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_28
+  rotate: true
+  xy: 1244, 7
+  size: 426, 615
+  orig: 720, 1400
+  offset: 129, 656
+  index: -1
+
+char_smith_simple4.webp
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/simple_dot/v2_simlpe_dot_b_0
+  rotate: false
+  xy: 4, 786
+  size: 410, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_1
+  rotate: true
+  xy: 858, 1151
+  size: 413, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_10
+  rotate: false
+  xy: 4, 50
+  size: 390, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_11
+  rotate: false
+  xy: 398, 47
+  size: 390, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_12
+  rotate: false
+  xy: 792, 47
+  size: 390, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_13
+  rotate: false
+  xy: 1186, 47
+  size: 390, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_14
+  rotate: false
+  xy: 1580, 4
+  size: 390, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_21
+  rotate: false
+  xy: 1622, 372
+  size: 391, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_22
+  rotate: false
+  xy: 1223, 415
+  size: 395, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_23
+  rotate: false
+  xy: 820, 415
+  size: 399, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_24
+  rotate: false
+  xy: 4, 418
+  size: 404, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_25
+  rotate: false
+  xy: 412, 415
+  size: 404, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_26
+  rotate: true
+  xy: 1657, 740
+  size: 407, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_27
+  rotate: false
+  xy: 418, 783
+  size: 409, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_28
+  rotate: false
+  xy: 831, 783
+  size: 409, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_29
+  rotate: false
+  xy: 1244, 783
+  size: 409, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_3
+  rotate: true
+  xy: 1226, 1151
+  size: 413, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_9
+  rotate: true
+  xy: 1594, 1151
+  size: 413, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_24
+  rotate: false
+  xy: 434, 1151
+  size: 420, 618
+  orig: 720, 1400
+  offset: 129, 656
+  index: -1
+image/simple_dot/v2_simlpe_dot_f_29
+  rotate: false
+  xy: 4, 1154
+  size: 426, 615
+  orig: 720, 1400
+  offset: 129, 656
+  index: -1
+
+char_smith_simple5.webp
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/simple_dot/v2_simlpe_dot_b_15
+  rotate: false
+  xy: 4, 372
+  size: 390, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_16
+  rotate: false
+  xy: 398, 372
+  size: 389, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_17
+  rotate: false
+  xy: 791, 372
+  size: 389, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_18
+  rotate: false
+  xy: 1184, 372
+  size: 389, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_2
+  rotate: false
+  xy: 1546, 4
+  size: 372, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_4
+  rotate: false
+  xy: 1168, 4
+  size: 374, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_5
+  rotate: false
+  xy: 784, 4
+  size: 380, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_6
+  rotate: false
+  xy: 395, 4
+  size: 385, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_7
+  rotate: false
+  xy: 4, 4
+  size: 387, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
+image/simple_dot/v2_simlpe_dot_b_8
+  rotate: false
+  xy: 1577, 372
+  size: 389, 364
+  orig: 720, 1400
+  offset: 129, 459
+  index: -1
